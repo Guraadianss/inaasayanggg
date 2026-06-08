@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.perkenalan {
+    position: absolute;
+    font-size: 50px;
+    left: 450px;
+    top: 30px;
+    }
+
+.pertanyaan {
+    position: absolute;
+    top: 90px;
+    font-size: 45px;
+    left: 250px;
+}
+
+.love {
+    position: absolute;
+    font-size: 60px;
+    top: 140px;
+    left: 638px;
+    color: red;
+}
+
+.btnGroup {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    top: 270px;
+    left: -20px;
+}
+
+.mau {
+    position: absolute;
+    margin-top: 20vh;
+    width: 70px;
+    height: 30px;
+    left: 560px;
+}
+
+.nggak {
+    position: absolute;
+    margin-top: 20vh;
+    width: 70px;
+    height: 30px;
+    right: 550px;
+}
+
+@media screen and (max-width: 720px) {
+    .perkenalan {
+        position: absolute;
+        font-size: 30px;
+        left: 45px;
+        top: 30px;
+    }
+
+    .pertanyaan {
+        position: absolute;
+        top: 90px;
+        font-size: 25px;
+        left: 2px;
+        text-align: center;
+    }
+
+    .love {
+        position: absolute;
+        font-size: 60px;
+        top: 160px;
+        left: 160px;
+        color: red;
+    }
+
+    .btnGroup {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        top: 270px;
+        left: 10px;
+    }
+
+    .mau {
+        position: absolute;
+        width: 140px;
+        height: 100px;
+        left: 25px;
+    }
+
+    .nggak {
+        position: absolute;
+        width: 65px;
+        height: 25px;
+        right: 80px;
+    }
+}
